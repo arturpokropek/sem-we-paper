@@ -1,0 +1,80 @@
+{
+  "benchmark_pooled": {
+    "label": "Reference: LLM ratings",
+    "beta_pe": 0.183092,
+    "se_pe": 0.01769,
+    "ci_pe": [0.14842, 0.217763],
+    "p_pe": 0,
+    "beta_am": 0.301848,
+    "se_am": 0.01719,
+    "ci_am": [0.268157, 0.335539],
+    "p_am": 0,
+    "R2": 0.151504,
+    "n_obs": 2800
+  },
+  "M3_a2a": {
+    "label": "M3: embedding centroid, stance contrast",
+    "beta_pe": 0.315053,
+    "se_pe": 0.009176,
+    "ci_pe": [0.297068, 0.333039],
+    "p_pe": 0,
+    "beta_am": 0.352184,
+    "se_am": 0.009059,
+    "ci_am": [0.334428, 0.36994],
+    "p_am": 0,
+    "R2": 0.276386,
+    "n_obs": 8400
+  },
+  "M2_a2b": {
+    "label": "M2: embedding centroid, pro-only",
+    "beta_pe": -0.55071,
+    "se_pe": 0.007377,
+    "ci_pe": [-0.565168, -0.536251],
+    "p_pe": 0,
+    "beta_am": -0.338872,
+    "se_am": 0.008244,
+    "ci_am": [-0.355029, -0.322715],
+    "p_am": 0,
+    "R2": 0.396598,
+    "n_obs": 8400
+  },
+  "M1_a2c": {
+    "label": "M1: dictionary stance count",
+    "beta_pe": -0.014834,
+    "se_pe": 0.010909,
+    "ci_pe": [-0.036214, 0.006547],
+    "p_pe": 0.173883,
+    "beta_am": -0.000385,
+    "se_am": 0.01091,
+    "ci_am": [-0.021768, 0.020998],
+    "p_am": 0.971844,
+    "R2": 0.00022,
+    "n_obs": 8400
+  },
+  "M4_local": {
+    "label": "M4: LLM annotation, local",
+    "beta_pe": 0.156863,
+    "se_pe": 0.024794,
+    "ci_pe": [0.108267, 0.205459],
+    "p_pe": 2.50705e-10,
+    "beta_am": 0.372077,
+    "se_am": 0.023579,
+    "ci_am": [0.325864, 0.41829],
+    "p_am": 0,
+    "R2": 0.210054,
+    "n_obs": 1512
+  },
+  "M5_frontier": {
+    "label": "M5: LLM annotation, frontier",
+    "beta_pe": 0.14657,
+    "se_pe": 0.025172,
+    "ci_pe": [0.097233, 0.195906],
+    "p_pe": 5.791486e-09,
+    "beta_am": 0.381755,
+    "se_am": 0.023883,
+    "ci_am": [0.334944, 0.428565],
+    "p_am": 0,
+    "R2": 0.21466,
+    "n_obs": 1510
+  }
+}

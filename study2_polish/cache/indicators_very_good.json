@@ -1,0 +1,14 @@
+{
+  "trust_vaccines": {
+    "PRO": ["szczepienia", "zaszczepiony", "zaszczepieni", "zaszczepić", "ospa", "ratują życie"],
+    "ANTI": ["skutki uboczne", "powikłania", "obowiązek szczepień", "autyzm"]
+  },
+  "pro_env": {
+    "PRO": ["zmiany klimatyczne", "zmiany klimatu", "ocieplenie", "globalne ocieplenie"],
+    "ANTI": {}
+  },
+  "accept_mig": {
+    "PRO": ["imigrant", "uchodźcy", "różnorodność", "pomoc", "pomagać"],
+    "ANTI": ["przestępstwa", "przestępczość", "zasiłki"]
+  }
+}

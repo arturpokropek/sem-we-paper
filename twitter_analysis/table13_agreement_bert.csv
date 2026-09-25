@@ -1,0 +1,4 @@
+construct,topic,n_presence_pairs,presence_kappa,presence_f1,n_both_present_stance,stance_exact_agree,stance_qwk,stance_pearson_r
+PE,KLIMAT,7557,0.835,0.872,842,0.765,0.533,0.539
+AM,IMIGRACJA,7557,0.821,0.853,493,0.907,0.429,0.443
+TV,SZCZEPIONKI,7557,0.94,0.956,1038,0.813,0.551,0.574

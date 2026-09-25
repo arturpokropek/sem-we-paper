@@ -1,0 +1,5 @@
+model,beta_pe,p_pe,beta_am,p_am,R2,n_obs
+"M4: LLM annotation, local gemma4:26b (Example 1 (synthetic, EN))",0.157,0,0.372,0,0.21,1512
+"M4: LLM annotation, local gemma4:26b (Example 2 (Polish))",0.25,0,0.263,0,0.169,588
+"M5: LLM annotation, frontier [PLACEHOLDER - no API call] (Example 1)",NA,NA,NA,NA,NA,NA
+"M5: LLM annotation, frontier [PLACEHOLDER - no API call] (Example 2)",NA,NA,NA,NA,NA,NA

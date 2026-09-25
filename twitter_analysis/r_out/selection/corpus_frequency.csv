@@ -1,0 +1,186 @@
+construct,polarity,phrase,n_docs,kept
+trust_vaccines,PRO,szczepionka,2805,TRUE
+trust_vaccines,PRO,szczepionki,8099,TRUE
+trust_vaccines,PRO,szczepienia,1606,TRUE
+trust_vaccines,PRO,szczepiony,103,TRUE
+trust_vaccines,PRO,zaszczepiony,173,TRUE
+trust_vaccines,PRO,zaszczepieni,244,TRUE
+trust_vaccines,PRO,zaszczepić,354,TRUE
+trust_vaccines,PRO,się zaszczepić,0,FALSE
+trust_vaccines,PRO,się szczepić,0,FALSE
+trust_vaccines,PRO,covid,5020,TRUE
+trust_vaccines,PRO,kowid,147,TRUE
+trust_vaccines,PRO,grypa,1609,TRUE
+trust_vaccines,PRO,ospa,75,TRUE
+trust_vaccines,PRO,lekarz,947,TRUE
+trust_vaccines,PRO,lekarze,1189,TRUE
+trust_vaccines,PRO,pediatra,44,TRUE
+trust_vaccines,PRO,nauka,1771,TRUE
+trust_vaccines,PRO,naukowcy,1459,TRUE
+trust_vaccines,PRO,ufam nauce,2,FALSE
+trust_vaccines,PRO,ratuje życie,17,TRUE
+trust_vaccines,PRO,ratują życie,27,TRUE
+trust_vaccines,PRO,skuteczne,398,TRUE
+trust_vaccines,PRO,skuteczność,370,TRUE
+trust_vaccines,PRO,bezpieczne,570,TRUE
+trust_vaccines,PRO,ochrona zdrowia,31,TRUE
+trust_vaccines,PRO,zdrowie publiczne,9,FALSE
+trust_vaccines,PRO,odporność stadna,18,TRUE
+trust_vaccines,PRO,obowiązkowe,363,TRUE
+trust_vaccines,PRO,dawka,207,TRUE
+trust_vaccines,PRO,przypominająca,44,TRUE
+trust_vaccines,PRO,mrna,778,TRUE
+trust_vaccines,PRO,badania,5305,TRUE
+trust_vaccines,PRO,dowody,678,TRUE
+trust_vaccines,ANTI,skutki uboczne,219,TRUE
+trust_vaccines,ANTI,powikłania,704,TRUE
+trust_vaccines,ANTI,wielkie firmy farmaceutyczne,3,FALSE
+trust_vaccines,ANTI,big pharma,76,TRUE
+trust_vaccines,ANTI,korporacje,158,TRUE
+trust_vaccines,ANTI,naturalna odporność,11,TRUE
+trust_vaccines,ANTI,eksperymentalna,12,TRUE
+trust_vaccines,ANTI,nieprzetestowane,7,FALSE
+trust_vaccines,ANTI,niesprawdzone,15,TRUE
+trust_vaccines,ANTI,przymus,259,TRUE
+trust_vaccines,ANTI,przymusowe,112,TRUE
+trust_vaccines,ANTI,przymusowe szczepienia,20,TRUE
+trust_vaccines,ANTI,obowiązek szczepień,36,TRUE
+trust_vaccines,ANTI,obowiązkowe szczepienia,53,TRUE
+trust_vaccines,ANTI,świadoma zgoda,5,FALSE
+trust_vaccines,ANTI,wolny wybór,28,TRUE
+trust_vaccines,ANTI,wolność medyczna,0,FALSE
+trust_vaccines,ANTI,moje ciało,0,FALSE
+trust_vaccines,ANTI,moja decyzja,0,FALSE
+trust_vaccines,ANTI,agenda,78,TRUE
+trust_vaccines,ANTI,spisek,214,TRUE
+trust_vaccines,ANTI,depopulacja,133,TRUE
+trust_vaccines,ANTI,bill gates,227,TRUE
+trust_vaccines,ANTI,kontrola,193,TRUE
+trust_vaccines,ANTI,autyzm,490,TRUE
+trust_vaccines,ANTI,wakefield,12,TRUE
+trust_vaccines,ANTI,trujące,14,TRUE
+trust_vaccines,ANTI,chemia,119,TRUE
+trust_vaccines,ANTI,rtęć,83,TRUE
+pro_env,PRO,zmiany klimatyczne,2021,TRUE
+pro_env,PRO,zmiany klimatu,3902,TRUE
+pro_env,PRO,ocieplenie,6077,TRUE
+pro_env,PRO,globalne ocieplenie,3644,TRUE
+pro_env,PRO,klimat,2060,TRUE
+pro_env,PRO,energia odnawialna,897,TRUE
+pro_env,PRO,energia słoneczna,55,TRUE
+pro_env,PRO,panele słoneczne,54,TRUE
+pro_env,PRO,fotowoltaika,159,TRUE
+pro_env,PRO,wiatraki,665,TRUE
+pro_env,PRO,energia wiatrowa,55,TRUE
+pro_env,PRO,atom,484,TRUE
+pro_env,PRO,atomowa,55,TRUE
+pro_env,PRO,ślad węglowy,141,TRUE
+pro_env,PRO,emisje,1702,TRUE
+pro_env,PRO,co2,0,FALSE
+pro_env,PRO,neutralność klimatyczna,18,TRUE
+pro_env,PRO,ekologia,186,TRUE
+pro_env,PRO,ekologiczny,98,TRUE
+pro_env,PRO,zrównoważony,59,TRUE
+pro_env,PRO,zrównoważony rozwój,44,TRUE
+pro_env,PRO,natura,230,TRUE
+pro_env,PRO,przyroda,89,TRUE
+pro_env,PRO,planeta,804,TRUE
+pro_env,PRO,ziemia,801,TRUE
+pro_env,PRO,ekosystem,44,TRUE
+pro_env,PRO,bioróżnorodność,19,TRUE
+pro_env,PRO,różnorodność biologiczna,2,FALSE
+pro_env,PRO,recykling,50,TRUE
+pro_env,PRO,segregacja,38,TRUE
+pro_env,PRO,elektromobilność,18,TRUE
+pro_env,PRO,ochrona środowiska,18,TRUE
+pro_env,PRO,klimatyczny,279,TRUE
+pro_env,PRO,transformacja energetyczna,130,TRUE
+pro_env,ANTI,klimatyczna histeria,3,FALSE
+pro_env,ANTI,histeria klimatyczna,19,TRUE
+pro_env,ANTI,alarmizm,6,FALSE
+pro_env,ANTI,alarmista,5,FALSE
+pro_env,ANTI,ekoterroryzm,18,TRUE
+pro_env,ANTI,klimatyzm,51,TRUE
+pro_env,ANTI,klimatyczny scam,1,FALSE
+pro_env,ANTI,klimatyczny przekręt,0,FALSE
+pro_env,ANTI,podatek węglowy,13,TRUE
+pro_env,ANTI,zielony ład,825,TRUE
+pro_env,ANTI,fit for 55,0,FALSE
+pro_env,ANTI,agenda klimatyczna,4,FALSE
+pro_env,ANTI,naturalny cykl,22,TRUE
+pro_env,ANTI,paliwa kopalne,2246,TRUE
+pro_env,ANTI,węgiel,1343,TRUE
+pro_env,ANTI,ropa,270,TRUE
+pro_env,ANTI,gaz,1137,TRUE
+pro_env,ANTI,regulacje,294,TRUE
+pro_env,ANTI,drogie,292,TRUE
+pro_env,ANTI,drogo,96,TRUE
+pro_env,ANTI,przesadzone,28,TRUE
+pro_env,ANTI,wymysł,122,TRUE
+pro_env,ANTI,globaliści,46,TRUE
+pro_env,ANTI,elity,374,TRUE
+pro_env,ANTI,propaganda,652,TRUE
+pro_env,ANTI,kłamstwo,433,TRUE
+pro_env,ANTI,panika,58,TRUE
+pro_env,ANTI,ekofanatyzm,0,FALSE
+pro_env,ANTI,ekofanatyk,0,FALSE
+accept_mig,PRO,imigrant,194,TRUE
+accept_mig,PRO,imigranci,2880,TRUE
+accept_mig,PRO,imigracja,271,TRUE
+accept_mig,PRO,uchodźca,641,TRUE
+accept_mig,PRO,uchodźcy,2608,TRUE
+accept_mig,PRO,azyl,291,TRUE
+accept_mig,PRO,cudzoziemiec,727,TRUE
+accept_mig,PRO,cudzoziemcy,1927,TRUE
+accept_mig,PRO,różnorodność,51,TRUE
+accept_mig,PRO,wielokulturowość,6,FALSE
+accept_mig,PRO,wielokulturowy,2,FALSE
+accept_mig,PRO,integracja,120,TRUE
+accept_mig,PRO,godność,108,TRUE
+accept_mig,PRO,talent,59,TRUE
+accept_mig,PRO,wykwalifikowany,4,FALSE
+accept_mig,PRO,wykwalifikowani,15,TRUE
+accept_mig,PRO,praca,854,TRUE
+accept_mig,PRO,pracownicy,312,TRUE
+accept_mig,PRO,wkład,151,TRUE
+accept_mig,PRO,pomoc,1861,TRUE
+accept_mig,PRO,pomagać,283,TRUE
+accept_mig,PRO,akceptacja,58,TRUE
+accept_mig,PRO,tolerancja,75,TRUE
+accept_mig,PRO,otwartość,38,TRUE
+accept_mig,PRO,otwartość granic,0,FALSE
+accept_mig,PRO,kultura,269,TRUE
+accept_mig,PRO,wzbogacenie,9,FALSE
+accept_mig,PRO,solidarność,215,TRUE
+accept_mig,PRO,humanitarny,25,TRUE
+accept_mig,PRO,ludzkość,325,TRUE
+accept_mig,PRO,godność człowieka,26,TRUE
+accept_mig,ANTI,nielegalni imigranci,249,TRUE
+accept_mig,ANTI,nielegalna imigracja,21,TRUE
+accept_mig,ANTI,nielegalni,375,TRUE
+accept_mig,ANTI,granica,255,TRUE
+accept_mig,ANTI,ochrona granicy,13,TRUE
+accept_mig,ANTI,ochrona granic,17,TRUE
+accept_mig,ANTI,kontrola granic,8,FALSE
+accept_mig,ANTI,kryzys migracyjny,32,TRUE
+accept_mig,ANTI,fala migracji,52,TRUE
+accept_mig,ANTI,masowa migracja,419,TRUE
+accept_mig,ANTI,masowa imigracja,31,TRUE
+accept_mig,ANTI,deportacja,240,TRUE
+accept_mig,ANTI,deportować,259,TRUE
+accept_mig,ANTI,przestępstwa,525,TRUE
+accept_mig,ANTI,przestępczość,296,TRUE
+accept_mig,ANTI,przestępcy,184,TRUE
+accept_mig,ANTI,obcy,197,TRUE
+accept_mig,ANTI,obcokrajowcy,2532,TRUE
+accept_mig,ANTI,tożsamość narodowa,4,FALSE
+accept_mig,ANTI,suwerenność,166,TRUE
+accept_mig,ANTI,muzułmanie,127,TRUE
+accept_mig,ANTI,islam,117,TRUE
+accept_mig,ANTI,terroryzm,99,TRUE
+accept_mig,ANTI,terror,181,TRUE
+accept_mig,ANTI,obciążenie,61,TRUE
+accept_mig,ANTI,zasiłki,121,TRUE
+accept_mig,ANTI,zapomogi,14,TRUE
+accept_mig,ANTI,kłopot,46,TRUE
+accept_mig,ANTI,problem,3944,TRUE

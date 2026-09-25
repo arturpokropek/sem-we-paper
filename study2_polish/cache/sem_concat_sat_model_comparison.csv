@@ -1,0 +1,11 @@
+model,beta_pe,p_pe,beta_am,p_am,R2,n_obs,level
+Survey Pokropek N=1736 (full),0.179,0,0.327,0,0.18,1736,single
+Survey Pokropek N=592 (GRUPA 1),0.2,0,0.318,0,0.187,592,single
+Reference: survey ratings (re-estimated),0.2,0,0.318,0,0.187,592,single
+A1: SEM-WE matrix,0.14,0.0027,0.46,0,0.266,592,single
+A2a: cosine + stance,-0.596,0,-0.061,0.0646,0.367,592,single
+A2b: cosine + PRO-only,-0.212,0,0.178,0,0.089,592,single
+A2c: count + stance,0.073,0.0761,-0.019,0.6457,0.006,592,single
+A2d: count + PRO-only,0.083,0.0424,0.038,0.3495,0.008,592,single
+A3a: doc-centroid,-0.2,0,0.366,0,0.223,592,single
+A3b: per-token mean,-0.098,0.013,0.509,0,0.287,592,single

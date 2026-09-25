@@ -1,0 +1,3 @@
+"dataset","scheme","B_ok","bpe","bpe_se","bpe_lo","bpe_hi","bam","bam_se","bam_lo","bam_hi","R2"
+"Study 3 (Polish long, satisfactory)","doc",120,0.174,0.084,0.036,0.321,0.382,0.09,0.207,0.568,0.247
+"Study 3 (Polish long, satisfactory)","person",120,0.178,0.079,0.049,0.369,0.381,0.085,0.224,0.543,0.249

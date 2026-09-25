@@ -1,0 +1,14 @@
+model,population,beta_pe,beta_am,R2,note
+M0 Human (polychoric WLSMV),user-level,0.500,0.363,0.563,benchmark target
+M0 Human (net-stance FIML),user-level,0.469,0.256,0.366,benchmark target
+M6 SEM-WE (A1),word-geometry,0.384,0.166,0.227,recovers (both + ; PE>AM)
+M1 Dictionary (A2c),full-corpus (primary),-0.016,-0.012,0.000,no signal
+M2 Centroid PRO-only (A2b),full-corpus (primary),0.209,0.008,0.044,AM collapses to ~0
+M3 Centroid stance (A2a),full-corpus (primary),0.139,0.356,0.150,ordering inverted (AM>PE)
+M1 Dictionary (A2c),annotated-only (robustness),-0.080,-0.041,0.008,no signal
+M2 Centroid PRO-only (A2b),annotated-only (robustness),-0.232,-0.326,0.114,both signs flip
+M3 Centroid stance (A2a),annotated-only (robustness),0.164,0.425,0.210,ordering inverted (AM>PE)
+BERT (polychoric WLSMV),user-level (leakage-safe subset),0.274,0.217,0.152,recovers (both + ; PE>AM); N=6497 authors; reused annotations_v2 checkpoint scored only on its non-train split + wider 354k corpus
+BERT (net-stance FIML),user-level (leakage-safe subset),0.265,0.148,0.106,recovers (both + ; PE>AM); N=6497 authors
+M4 LLM local gemma4:26b (polychoric WLSMV),user-level,0.233,0.322,0.237,both + but ordering inverted (AM>PE); N=9436 authors; presence-variant score all 3 constructs/tweet, sign(score-3) map
+M4 LLM local gemma4:26b (net-stance FIML),user-level,0.247,0.294,0.213,both + but ordering inverted (AM>PE); N=9436 authors

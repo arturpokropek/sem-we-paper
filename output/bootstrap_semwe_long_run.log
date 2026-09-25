@@ -1,0 +1,34 @@
+Long corpus: 1776 documents, 592 respondents, threshold = satisfactory, B = 120
+Single retrain on the full corpus: beta_pe 0.121  beta_am 0.381  R2 0.195
+  doc: 10/120 (ok 10)
+ TRUE  doc: 20/120 (ok 20)
+ TRUE  doc: 30/120 (ok 30)
+ TRUE  doc: 40/120 (ok 40)
+ TRUE  doc: 50/120 (ok 50)
+ TRUE  doc: 60/120 (ok 60)
+ TRUE  doc: 70/120 (ok 70)
+ TRUE  doc: 80/120 (ok 80)
+ TRUE  doc: 90/120 (ok 90)
+ TRUE  doc: 100/120 (ok 100)
+ TRUE  doc: 110/120 (ok 110)
+ TRUE  doc: 120/120 (ok 120)
+ TRUE  person: 10/120 (ok 10)
+ TRUE  person: 20/120 (ok 20)
+ TRUE  person: 30/120 (ok 30)
+ TRUE  person: 40/120 (ok 40)
+ TRUE  person: 50/120 (ok 50)
+ TRUE  person: 60/120 (ok 60)
+ TRUE  person: 70/120 (ok 70)
+ TRUE  person: 80/120 (ok 80)
+ TRUE  person: 90/120 (ok 90)
+ TRUE  person: 100/120 (ok 100)
+ TRUE  person: 110/120 (ok 110)
+ TRUE  person: 120/120 (ok 120)
+ TRUE                             dataset scheme B_ok   bpe bpe_se bpe_lo bpe_hi
+ Study 3 (Polish long, satisfactory)    doc  120 0.174  0.084  0.036  0.321
+ Study 3 (Polish long, satisfactory) person  120 0.178  0.079  0.049  0.369
+   bam bam_se bam_lo bam_hi    R2
+ 0.382  0.090  0.207  0.568 0.247
+ 0.381  0.085  0.224  0.543 0.249
+
+B = 120 , dim = 100 . 'doc' resamples documents (paper's scheme); 'person' resamples respondents.

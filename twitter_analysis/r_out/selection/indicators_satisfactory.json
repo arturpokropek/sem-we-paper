@@ -1,0 +1,14 @@
+{
+  "trust_vaccines": {
+    "PRO": ["szczepionka", "szczepionki", "szczepienia", "zaszczepiony", "zaszczepieni", "covid", "kowid", "mrna"],
+    "ANTI": ["skutki uboczne", "powikłania", "obowiązek szczepień", "obowiązkowe szczepienia", "autyzm", "rtęć"]
+  },
+  "pro_env": {
+    "PRO": ["zmiany klimatyczne", "zmiany klimatu", "globalne ocieplenie"],
+    "ANTI": ["podatek węglowy", "zielony ład", "paliwa kopalne", "węgiel", "ropa", "gaz", "drogie", "drogo"]
+  },
+  "accept_mig": {
+    "PRO": ["imigrant", "imigranci", "uchodźcy", "cudzoziemcy"],
+    "ANTI": ["nielegalni imigranci", "nielegalni", "przestępstwa", "przestępcy", "obcokrajowcy"]
+  }
+}

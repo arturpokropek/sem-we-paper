@@ -1,0 +1,40 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# local data not for redistribution (see study2_polish/data/README.txt)
+study2_polish/data/survey2_grupa1_long.csv
+study2_polish/data/survey2_grupa1_concat.csv
+study2_polish/data/raw_spss/
+twitter_analysis/gold_stance_long.csv
+twitter_analysis/corpus_*.csv
+
+# Credentials and private reconstruction artifacts
+.env
+.env.*
+!.env.example
+*.log
+output/validation/
+output/annotation/
+bert_training/annotated/
+bert_training/data/
+bert_training/models/
+bert_training/wandb/
+wandb/
+twitter_analysis/twitter_concat.csv
+twitter_analysis/twitter_docs_*.csv
+twitter_analysis/r_out/
+study2_polish/cache/corpus_ngram.txt
+
+output/replication/

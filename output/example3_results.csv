@@ -1,0 +1,7 @@
+model,route,beta_pe,beta_am,R2,n_obs
+M0: Human (polychoric),polychoric->WLSMV,0.5,0.363,0.563,9912
+M0: Human (net-stance),net-stance->linear,0.469,0.256,0.366,9912
+M4: LLM (polychoric),polychoric->WLSMV,0.233,0.322,0.237,9436
+M4: LLM (net-stance),net-stance->linear,0.247,0.294,0.213,9436
+BERT (polychoric),polychoric->WLSMV,0.274,0.217,0.152,6497
+BERT (net-stance),net-stance->linear,0.265,0.148,0.106,6497

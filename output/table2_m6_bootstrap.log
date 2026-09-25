@@ -1,0 +1,20 @@
+[1/3] Loading + rebuilding the tokenized corpus (mirrors 01_compute_sem_extras.R)...
+ℹ Using "','" as decimal and "'.'" as grouping mark. Use `read_delim()` for more control.
+  N documents: 8400
+[2/3] Running B = 120 document-bootstrap replicates at N = 8400 (single-threaded, slow)...
+  rep  10/120  (ok=10)  elapsed=134s  avg=13.4s/rep  est.remaining=1475s
+  rep  20/120  (ok=20)  elapsed=267s  avg=13.3s/rep  est.remaining=1333s
+  rep  30/120  (ok=30)  elapsed=407s  avg=13.6s/rep  est.remaining=1220s
+  rep  40/120  (ok=40)  elapsed=543s  avg=13.6s/rep  est.remaining=1087s
+  rep  50/120  (ok=50)  elapsed=682s  avg=13.6s/rep  est.remaining=955s
+  rep  60/120  (ok=60)  elapsed=814s  avg=13.6s/rep  est.remaining=814s
+  rep  70/120  (ok=70)  elapsed=962s  avg=13.7s/rep  est.remaining=687s
+  rep  80/120  (ok=80)  elapsed=1096s  avg=13.7s/rep  est.remaining=548s
+  rep  90/120  (ok=90)  elapsed=1229s  avg=13.7s/rep  est.remaining=410s
+  rep 100/120  (ok=100)  elapsed=1357s  avg=13.6s/rep  est.remaining=271s
+  rep 110/120  (ok=110)  elapsed=1485s  avg=13.5s/rep  est.remaining=135s
+  rep 120/120  (ok=120)  elapsed=1614s  avg=13.5s/rep  est.remaining=0s
+[3/3] Summarizing bootstrap distribution...
+Full-sample point estimate: beta_pe=0.232 beta_am=0.185 R2=0.119
+Bootstrap (B=120, 120 converged): beta_pe=0.195 [0.117, 0.277]  beta_am=0.273 [0.202, 0.346]
+Wrote output/table2_m6_bootstrap.json 

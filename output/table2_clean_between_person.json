@@ -1,0 +1,20 @@
+{
+  "n_posts": 8400,
+  "n_persons": 2800,
+  "n_used": 2800,
+  "max_within_person_sd": 0,
+  "clean_between_person": {
+    "beta_pe": 0.183092,
+    "se_pe": 0.01769,
+    "ci_pe": [0.14842, 0.217763],
+    "p_pe": 0,
+    "beta_am": 0.301848,
+    "se_am": 0.01719,
+    "ci_am": [0.268157, 0.335539],
+    "p_am": 0,
+    "R2": 0.151504
+  },
+  "meta": {
+    "generated_by": "09_table2_clean_between_person.R"
+  }
+}

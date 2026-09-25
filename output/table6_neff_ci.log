@@ -1,0 +1,52 @@
+[Table 6] n=1000 d=50 ... (elapsed so far: 0s)
+    reps_ok=40  SD_pe=0.108 SD_am=0.094  Neff_pe=105 [55,280]  Neff_am=129 [64,324]
+[Table 6] n=1000 d=100 ... (elapsed so far: 41s)
+    reps_ok=40  SD_pe=0.101 SD_am=0.101  Neff_pe=127 [91,210]  Neff_am=116 [80,191]
+[Table 6] n=1000 d=300 ... (elapsed so far: 103s)
+    reps_ok=40  SD_pe=0.104 SD_am=0.101  Neff_pe=131 [77,296]  Neff_am=126 [81,241]
+[Table 6] n=2000 d=50 ... (elapsed so far: 247s)
+    reps_ok=40  SD_pe=0.069 SD_am=0.066  Neff_pe=270 [191,456]  Neff_am=271 [202,428]
+[Table 6] n=2000 d=100 ... (elapsed so far: 326s)
+[Table 6] n=2000 d=300 ... (elapsed so far: 447s)
+    reps_ok=40  SD_pe=0.058 SD_am=0.063  Neff_pe=442 [321,712]  Neff_am=332 [242,521]
+    reps_ok=40  SD_pe=0.057 SD_am=0.068  Neff_pe=486 [312,892]  Neff_am=294 [180,623]
+[Table 6] n=4000 d=50 ... (elapsed so far: 733s)
+    reps_ok=40  SD_pe=0.041 SD_am=0.054  Neff_pe=725 [540,1137]  Neff_am=399 [251,775]
+[Table 6] n=4000 d=100 ... (elapsed so far: 889s)
+    reps_ok=40  SD_pe=0.047 SD_am=0.040  Neff_pe=680 [500,1039]  Neff_am=843 [596,1452]
+[Table 6] n=4000 d=300 ... (elapsed so far: 1150s)
+    reps_ok=40  SD_pe=0.050 SD_am=0.041  Neff_pe=721 [524,1164]  Neff_am=962 [680,1569]
+[Table 6] n=8400 d=50 ... (elapsed so far: 1755s)
+    reps_ok=40  SD_pe=0.033 SD_am=0.032  Neff_pe=1142 [689,2900]  Neff_am=1106 [733,2073]
+[Table 6] n=8400 d=100 ... (elapsed so far: 2086s)
+    reps_ok=40  SD_pe=0.019 SD_am=0.019  Neff_pe=3652 [2198,7420]  Neff_am=3521 [2542,5777]
+[Table 6] n=8400 d=300 ... (elapsed so far: 2587s)
+    reps_ok=40  SD_pe=0.016 SD_am=0.017  Neff_pe=7526 [5432,11683]  Neff_am=6346 [4353,10993]
+=== Table 6 with Neff bootstrap CI ===
+ n_docs   d reps    V sd_pe sd_am Neff_pe Neff_pe_ci_lo Neff_pe_ci_hi Neff_am
+   1000  50   40 3466 0.108 0.094     105            55           280     129
+   1000 100   40 3456 0.101 0.101     127            91           210     116
+   1000 300   40 3465 0.104 0.101     131            77           296     126
+   2000  50   40 4623 0.069 0.066     270           191           456     271
+   2000 100   40 4633 0.058 0.063     442           321           712     332
+   2000 300   40 4636 0.057 0.068     486           312           892     294
+   4000  50   40 6025 0.041 0.054     725           540          1137     399
+   4000 100   40 6032 0.047 0.040     680           500          1039     843
+   4000 300   40 6028 0.050 0.041     721           524          1164     962
+   8400  50   40 7828 0.033 0.032    1142           689          2900    1106
+   8400 100   40 7828 0.019 0.019    3652          2198          7420    3521
+   8400 300   40 7828 0.016 0.017    7526          5432         11683    6346
+ Neff_am_ci_lo Neff_am_ci_hi
+            64           324
+            80           191
+            81           241
+           202           428
+           242           521
+           180           623
+           251           775
+           596          1452
+           680          1569
+           733          2073
+          2542          5777
+          4353         10993
+Wrote output/table6_neff_ci.json 

@@ -1,0 +1,3 @@
+model,beta_pe,p_pe,beta_am,p_am,R2,n_obs
+"M5: LLM annotation, frontier claude-opus-4-8 (Example 1 (synthetic, EN))",0.147,0,0.382,0,0.215,1510
+"M5: LLM annotation, frontier claude-opus-4-8 (Example 2 (Polish))",0.285,0,0.267,0,0.204,589

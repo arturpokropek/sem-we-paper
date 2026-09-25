@@ -1,0 +1,19 @@
+model,beta_pe,p_pe,beta_am,p_am,R2,n_obs,level
+Survey Pokropek N=1736 (full),0.179,0,0.327,0,0.18,1736,single
+Survey Pokropek N=592 (GRUPA 1),0.2,0,0.318,0,0.187,592,single
+Reference: survey ratings (re-estimated),0.2,0,0.318,0,0.187,592,single
+A1: SEM-WE matrix,0.098,6e-4,0.375,0,0.179,1776,single
+A2a: cosine + stance,-0.665,0,0.075,0,0.442,1773,single
+A2b: cosine + PRO-only,-0.747,0,-0.407,0,0.57,1773,single
+A2c: count + stance,-0.186,0,-0.047,0.0435,0.035,1776,single
+A2d: count + PRO-only,-0.287,0,-0.236,0,0.117,1776,single
+A3a: doc-centroid,-0.803,0,-0.438,0,0.555,1773,single
+A3b: per-token mean,-0.798,0,-0.452,0,0.533,1773,single
+A2a: cosine + stance (multilevel) [WITHIN],-0.738,0,0.208,0,NA,1773,within
+A2a: cosine + stance (multilevel) [BETWEEN],NA,0,NA,0.0026,NA,592,between
+A2b: cosine + PRO-only (multilevel) [WITHIN],-0.917,NA,-0.559,NA,NA,1773,within
+A2b: cosine + PRO-only (multilevel) [BETWEEN],NA,NA,NA,NA,NA,592,between
+A2c: count + stance (multilevel) [WITHIN],-0.265,NA,-0.063,NA,NA,1776,within
+A2c: count + stance (multilevel) [BETWEEN],NA,NA,NA,NA,NA,592,between
+A2d: count + PRO-only (multilevel) [WITHIN],-0.391,NA,-0.332,NA,NA,1776,within
+A2d: count + PRO-only (multilevel) [BETWEEN],NA,NA,NA,NA,NA,592,between

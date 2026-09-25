@@ -1,0 +1,14 @@
+{
+  "trust_vaccines": {
+    "PRO": ["vaccinated", "boosted", "trust science", "vaccines work", "protect community", "cdc"],
+    "ANTI": ["big pharma", "experimental", "coercion", "informed consent", "medical freedom"]
+  },
+  "pro_env": {
+    "PRO": ["renewable energy", "solar", "net zero", "carbon neutral", "green"],
+    "ANTI": ["climate hysteria", "carbon tax", "green agenda"]
+  },
+  "accept_mig": {
+    "PRO": ["diversity", "diverse", "talent", "talented", "skilled"],
+    "ANTI": ["border", "border crisis", "secure border", "border control", "sovereignty", "immigration law"]
+  }
+}

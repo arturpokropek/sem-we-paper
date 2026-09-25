@@ -1,0 +1,27 @@
+{
+  "model": "gemma4:26b",
+  "temperature": 0,
+  "n_persons_ex1": 1500,
+  "seed": 42,
+  "run_frontier": false,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "score": {
+        "type": "string",
+        "enum": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "absent"
+        ]
+      }
+    },
+    "required": [
+      "score"
+    ]
+  },
+  "ollama_show_excerpt": "  Model\n    architecture        gemma4    \n    parameters          25.8B     \n    context length      262144    \n    embedding length    2816      \n    quantization        Q4_K_M    \n    requires            0.20.0    \n\n  Capabilities\n    completion    \n    vision        \n    tools         \n    thinking      \n\n  Parameters\n    temperature    1       \n    top_k          64      \n    top_p          0.95    \n\n  License\n    Apache License               \n    Version 2.0, January 2004    \n    ...                          \n\n"
+}

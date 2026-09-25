@@ -1,0 +1,3 @@
+# Minimal figure-rendering environment; versions are not a historical lockfile.
+numpy
+matplotlib

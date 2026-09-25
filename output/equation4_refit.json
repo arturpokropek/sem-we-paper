@@ -1,0 +1,18 @@
+{
+  "C_hat": 3013.2,
+  "r2_fixed": 0.91,
+  "free_exponent_n": 1.47,
+  "free_exponent_d": 0.36,
+  "r2_free": 0.918,
+  "C_free": 1170.8,
+  "corr_intercept_n_exponent": -0.84,
+  "corr_intercept_d_exponent": -0.54,
+  "neff_pe_8400_100": 3652,
+  "neff_am_8400_100": 3521,
+  "vocab_min": 3456,
+  "vocab_max": 7828,
+  "meta": {
+    "generated_by": "11_effective_n_calibration.R",
+    "source": "output/table6_neff_ci.csv"
+  }
+}

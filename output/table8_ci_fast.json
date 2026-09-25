@@ -1,0 +1,67 @@
+{
+  "M3_a2a_long": {
+    "label": "M3: embedding centroid, stance contrast (long)",
+    "beta_pe": -0.665323,
+    "se_pe": 0.013348,
+    "ci_pe": [-0.691484, -0.639162],
+    "p_pe": 0,
+    "beta_am": 0.075036,
+    "se_am": 0.017769,
+    "ci_am": [0.04021, 0.109863],
+    "p_am": 0.000024,
+    "R2": 0.441862,
+    "n_obs": 1773
+  },
+  "M2_a2b_long": {
+    "label": "M2: embedding centroid, pro-only (long)",
+    "beta_pe": -0.747188,
+    "se_pe": 0.013146,
+    "ci_pe": [-0.772954, -0.721422],
+    "p_pe": 0,
+    "beta_am": -0.407277,
+    "se_am": 0.016373,
+    "ci_am": [-0.439368, -0.375186],
+    "p_am": 0,
+    "R2": 0.569601,
+    "n_obs": 1773
+  },
+  "M1_a2c_long": {
+    "label": "M1: dictionary stance count (long)",
+    "beta_pe": -0.186188,
+    "se_pe": 0.023076,
+    "ci_pe": [-0.231417, -0.14096],
+    "p_pe": 6.661338e-16,
+    "beta_am": -0.047396,
+    "se_am": 0.023455,
+    "ci_am": [-0.093366, -0.001425],
+    "p_am": 0.04331,
+    "R2": 0.034807,
+    "n_obs": 1776
+  },
+  "M4_local": {
+    "label": "M4: LLM annotation, local",
+    "beta_pe": 0.249921,
+    "se_pe": 0.039476,
+    "ci_pe": [0.17255, 0.327293],
+    "p_pe": 2.436276e-10,
+    "beta_am": 0.26311,
+    "se_am": 0.038456,
+    "ci_am": [0.187739, 0.338482],
+    "p_am": 7.81375e-12,
+    "R2": 0.168774,
+    "n_obs": 588
+  },
+  "M5_frontier": {
+    "label": "M5: LLM annotation, frontier",
+    "beta_pe": 0.285023,
+    "se_pe": 0.038856,
+    "ci_pe": [0.208867, 0.36118],
+    "p_pe": 2.211564e-13,
+    "beta_am": 0.26666,
+    "se_am": 0.038419,
+    "ci_am": [0.19136, 0.34196],
+    "p_am": 3.898215e-12,
+    "R2": 0.203809,
+    "n_obs": 589
+  }
+}

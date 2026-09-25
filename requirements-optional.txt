@@ -1,0 +1,11 @@
+# Install only for the optional Python analyses/training you intend to run.
+-r requirements.txt
+pandas
+scikit-learn
+scipy
+torch
+transformers
+wandb
+PyYAML
+anthropic
+python-dotenv
